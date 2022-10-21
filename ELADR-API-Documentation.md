@@ -1,4 +1,6 @@
-## **_GET Request:_** <a href="http://localhost:8000/eladr">**http://localhost:8000/eladr**</a></br>
+## Check Server Status
+   
+   **_GET Request:_** <a href="http://localhost:8000/eladr">**http://localhost:8000/eladr**</a></br>
 
    **Description:** Check if the server is up and running. <br/>
 
@@ -17,13 +19,22 @@
    ```
    <br/>
 
-## **_GET Request:_** <a href="http://localhost:8000/evaluvate">**http://localhost:8000/evaluvate**</a></br>
+## Validate Token
+
+   **_GET Request:_** <a href="http://localhost:8000/evaluvate">**http://localhost:8000/evaluvate**</a></br>
 
    **Description:** Validate whether the token exists. <br/>
 
    **Postman Screenshot:** <br/>
-   ![image](https://user-images.githubusercontent.com/100613640/197252303-b65fe913-76b3-40e2-857c-5bd8f7ce5bed.png)
+   ![image](https://user-images.githubusercontent.com/100613640/197275420-32b1d4b3-da19-4789-91c2-d7b39c1ec344.png)
    <br/>
+
+   **Request Body JSON:**
+   ```sh
+   {
+    "address":"addr1qxq4jh772sd96c32fsjrve3qhxnen2f7zr7k2xxjdhn0pw9fkzxk5uul6d49xc0tgmvm4j0cnsmz39ymfrwphh8tmmrspsjdpt"
+   }
+   ```
 
    **Response JSON:**
 
@@ -41,7 +52,9 @@
    <br/>
 
 
-## **_POST Request:_** <a href="http://localhost:8000/meta">**http://localhost:8000/meta**</a></br>
+## Post Metadata
+
+   **_POST Request:_** <a href="http://localhost:8000/meta">**http://localhost:8000/meta**</a></br>
 
    **Description:** Post metadata to IPFS. <br/>
 
@@ -67,7 +80,9 @@
 
    <br/>
 
-## **_GET Request:_** <a href="http://localhost:8000/meta">**http://localhost:8000/meta**</a></br>
+## Fetch Metadata
+   
+   **_GET Request:_** <a href="http://localhost:8000/meta">**http://localhost:8000/meta**</a></br>
 
    **Description:** Fetch metadata by CID hash from IPFS. <br/>
 
@@ -95,7 +110,9 @@
 
    <br/>
 
-## **_POST Request:_** <a href="http://localhost:8000/meta">**http://localhost:8000/meta**</a></br>
+## Upload File
+
+   **_POST Request:_** <a href="http://localhost:8000/meta">**http://localhost:8000/meta**</a></br>
 
    <a href="http://localhost:8000/file">**http://localhost:8000/file**</a></br>
 
@@ -117,7 +134,9 @@
 
    <br/>
 
-## **_GET Request:_** <a href="http://localhost:8000/file">**http://localhost:8000/file**</a></br>
+## Fetch Uploaded File
+
+   **_GET Request:_** <a href="http://localhost:8000/file">**http://localhost:8000/file**</a></br>
 
    **Description:** Fetch media file by CID hash from IPFS. <br/>
 
@@ -141,7 +160,9 @@
 
    <br/>
 
-## **_POST Request:_** <a href="http://localhost:8000/database">**http://localhost:8000/database**</a></br>
+## Post To Database
+
+   **_POST Request:_** <a href="http://localhost:8000/database">**http://localhost:8000/database**</a></br>
 
    **Description:** Post metadata hash and other details to database. <br/>
 
@@ -179,7 +200,9 @@
 
    <br/>
 
-## **_GET Request:_** <a href="http://localhost:8000/database">**http://localhost:8000/database**</a></br>
+## Fetch From Database
+
+   **_GET Request:_** <a href="http://localhost:8000/database">**http://localhost:8000/database**</a></br>
 
    **Description:** Fetch details from database by id. <br/>
 
@@ -213,7 +236,9 @@
 
    <br/>
 
-## **_GET Request:_** <a href="http://localhost:8000/files">**http://localhost:8000/files**</a></br>
+## Fetch All Database Records
+
+   **_GET Request:_** <a href="http://localhost:8000/files">**http://localhost:8000/files**</a></br>
 
    **Description:** Fetch all records from database. <br/>
 
@@ -252,7 +277,9 @@
 
    <br/>
 
-## **_GET Request:_** <a href="http://localhost:8000/search">**http://localhost:8000/search**</a></br>
+## Search Term
+
+   **_GET Request:_** <a href="http://localhost:8000/search">**http://localhost:8000/search**</a></br>
 
    **Description:** Search term. <br/>
 
