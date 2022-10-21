@@ -32,7 +32,7 @@
    **Request Body JSON:**
    ```sh
    {
-    "address":"addr1qxq4jh772sd96c32fsjrve3qhxnen2f7zr7k2xxjdhn0pw9fkzxk5uul6d49xc0tgmvm4j0cnsmz39ymfrwphh8tmmrspsjdpt"
+    "address":"addr1qxz5kymdh0j49emj5dzjpv7mdnacdzvmahefadsp3rkypkll54hl9gsny78lpvlvc2ktx6ww3zhysuja7p3fyzs0zjzq4dxest"
    }
    ```
 
