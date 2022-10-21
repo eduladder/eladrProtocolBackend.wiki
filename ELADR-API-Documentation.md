@@ -41,6 +41,12 @@
    ```sh
    [
     {
+        "policy": "2d420236ffaada336c21e3f4520b799f6e246d8618f2fc89a4907da6",
+        "name": "EduladderToken",
+        "fingerPrint": "asset1ny2ehvl20cp5y7mmn5qq332sgdncdmsgrcqlwh",
+        "balance": "11,342.136042"
+    },
+    {
         "policy": "",
         "name": "",
         "fingerPrint": "",
