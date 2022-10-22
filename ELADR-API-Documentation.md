@@ -285,38 +285,45 @@
 
 ## Search Term
 
-   **_GET Request:_** <a href="http://localhost:8000/search">**http://localhost:8000/search**</a></br>
+   **_POST Request:_** <a href="http://localhost:8000/search?searchTerm=video_hash">**http://localhost:8000/search?searchTerm=video_hash**</a></br>
 
-   **Description:** Search term. <br/>
+   **Description:** Search records from the database by video hash. <br/>
 
    **Postman Screenshot:** <br/>
-   ![image](https://user-images.githubusercontent.com/100613640/197261644-b6782a92-1cd0-4c41-b25d-225e184fb0a9.png)
+   ![image](https://user-images.githubusercontent.com/100613640/197347655-ce8dea53-3907-46ee-b751-36061842566f.png)
    <br/>
 
-   **Request Body JSON:**
+   **Query Parameters JSON:** <br/>
+   ![image](https://user-images.githubusercontent.com/100613640/197347742-6377ec60-3063-472e-bf82-57fcec3556b4.png)
+   <br/>
 
-   ```sh
-   {
-   "query": "abcd"
-   }
-   ```
 
    **Response JSON:**
-
    ```sh
-   <!DOCTYPE html>
-   <html lang="en">
-
-   <head>
-       <meta charset="utf-8">
-   <title>Error</title>
-   </head>
-
-   <body>
-   <pre>Cannot GET /search</pre>
-   </body>
-
-   </html>
+   [
+    {
+        "id": 2,
+        "hashvideo": "video901283",
+        "hashmeta": "meta132123",
+        "wallet": "wallet123123",
+        "title": "title1",
+        "description": "description1",
+        "myDate": "2022-10-21T18:03:02.000Z",
+        "createdAt": "2022-10-21T18:03:02.000Z",
+        "updatedAt": "2022-10-21T18:03:02.000Z"
+    },
+    {
+        "id": 3,
+        "hashvideo": "video901283",
+        "hashmeta": "meta132123",
+        "wallet": "wallet123123",
+        "title": "title1",
+        "description": "description1",
+        "myDate": "2022-10-22T06:42:59.000Z",
+        "createdAt": "2022-10-22T06:42:59.000Z",
+        "updatedAt": "2022-10-22T06:42:59.000Z"
+    }
+   ]
    ```
 
    <br/>
