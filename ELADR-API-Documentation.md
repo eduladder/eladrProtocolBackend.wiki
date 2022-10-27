@@ -21,17 +21,18 @@
 
 ## Validate Token
 
-   **_GET Request:_** <a href="http://localhost:8000/evaluvate?address=addr1qxz5kymdh0j49emj5dzjpv7mdnacdzvmahefadsp3rkypkll54hl9gsny78lpvlvc2ktx6ww3zhysuja7p3fyzs0zjzq4dxest">**http://localhost:8000/evaluvate?address=wallet_address_here**</a></br>
+   **_GET Request:_** <a href="http://localhost:8000/addr1qxz5kymdh0j49emj5dzjpv7mdnacdzvmahefadsp3rkypkll54hl9gsny78lpvlvc2ktx6ww3zhysuja7p3fyzs0zjzq4dxest">**http://localhost:8000/evaluvate/wallet_address_here**</a></br>
 
-   **Description:** Validate whether the token exists. <br/>
+   **Description:** Validate whether a certain address owns any token. <br/>
 
    **Postman Screenshot:** <br/>
-   ![image](https://user-images.githubusercontent.com/100613640/197275420-32b1d4b3-da19-4789-91c2-d7b39c1ec344.png)
+   ![image](https://user-images.githubusercontent.com/100613640/198363998-34655d35-a55a-4397-acbf-8bf9e2b67a92.png)
    <br/>
 
-   **Query Parameters:**
+   **Path Parameters:**
    ```sh
-   "address":"addr1qxz5kymdh0j49emj5dzjpv7mdnacdzvmahefadsp3rkypkll54hl9gsny78lpvlvc2ktx6ww3zhysuja7p3fyzs0zjzq4dxest"
+   Template  -->  /:address 
+   Example   -->  /addr1qxz5kymdh0j49emj5dzjpv7mdnacdzvmahefadsp3rkypkll54hl9gsny78lpvlvc2ktx6ww3zhysuja7p3fyzs0zjzq4dxest
    ```
 
    **Response JSON:**
@@ -86,18 +87,19 @@
 
 ## Fetch Metadata
    
-   **_GET Request:_** <a href="http://localhost:8000/meta?hash=QmNu7czQQpmVjKtxGZFVBjN2rcmg9eC9HvpMfGU4Z2fVtR">**http://localhost:8000/meta?hash=metadata_hash_here**</a></br>
+   **_GET Request:_** <a href="http://localhost:8000/meta/QmNu7czQQpmVjKtxGZFVBjN2rcmg9eC9HvpMfGU4Z2fVtR">**http://localhost:8000/meta/metadata_hash_here**</a></br>
 
    **Description:** Fetch metadata by CID hash from IPFS. <br/>
 
    **Postman Screenshot:** <br/>
-   ![image](https://user-images.githubusercontent.com/100613640/198300347-5321ab01-c503-4d98-ae08-f21118b40adc.png)
+   ![image](https://user-images.githubusercontent.com/100613640/198364304-3f4cd0b9-a04f-48c7-a4df-38d2a2ae59ca.png)
    <br/>
 
-   **Query Parameters:**
+   **Path Parameters:**
 
    ```sh
-   "hash":"QmNu7czQQpmVjKtxGZFVBjN2rcmg9eC9HvpMfGU4Z2fVtR"
+   Template  -->  /:hash
+   Example   -->  /QmNu7czQQpmVjKtxGZFVBjN2rcmg9eC9HvpMfGU4Z2fVtR
    ```
 
    **Response JSON:**
@@ -138,18 +140,19 @@
 
 ## Fetch Uploaded File
 
-   **_GET Request:_** <a href="http://localhost:8000/file?hash=QmNu7czQQpmVjKtxGZFVBjN2rcmg9eC9HvpMfGU4Z2fVtR">**http://localhost:8000/file?hash=file_hash_here**</a></br>
+   **_GET Request:_** <a href="http://localhost:8000/file/QmNu7czQQpmVjKtxGZFVBjN2rcmg9eC9HvpMfGU4Z2fVtR">**http://localhost:8000/file/file_hash_here**</a></br>
 
    **Description:** Fetch media file by CID hash from IPFS. <br/>
 
    **Postman Screenshot:** <br/>
-   ![image](https://user-images.githubusercontent.com/100613640/198300613-8d693215-8b71-49da-9587-12a02beb4167.png)
+   ![image](https://user-images.githubusercontent.com/100613640/198364503-b9f9e8a5-2435-41d7-bb82-5cc9aba4b08d.png)
    <br/>
 
-   **Query Parameters:**
+   **Path Parameters:**
 
    ```sh
-   "hash":"QmNu7czQQpmVjKtxGZFVBjN2rcmg9eC9HvpMfGU4Z2fVtR"
+   Template  -->  /:hash
+   Example   -->  /QmNu7czQQpmVjKtxGZFVBjN2rcmg9eC9HvpMfGU4Z2fVtR
    ```
 
    **Response JSON:**
@@ -202,18 +205,19 @@
 
 ## Fetch From Database
 
-   **_GET Request:_** <a href="http://localhost:8000/database?id=4">**http://localhost:8000/database?id=record_id**</a></br>
+   **_GET Request:_** <a href="http://localhost:8000/database/4">**http://localhost:8000/database/record_id**</a></br>
 
    **Description:** Fetch details from database by id. <br/>
 
    **Postman Screenshot:** <br/>
-   ![image](https://user-images.githubusercontent.com/100613640/198301025-46d536ba-c64d-4229-966b-55c0bd9bb5a0.png)
+   ![image](https://user-images.githubusercontent.com/100613640/198367011-7f70a2ad-b922-4646-ba24-2cddeb2b54cb.png)
    <br/>
 
-   **Query Parameters:**
+   **Path Parameters:**
 
    ```sh
-   "id":"3"
+   Template  -->  /:id
+   Example   -->  /3
    ```
 
    **Response JSON:**
@@ -277,18 +281,19 @@
 
 ## Search Term
 
-   **_POST Request:_** <a href="http://localhost:8000/search?searchTerm=QmYY1AkuDCV2C7EPN3vggRJqSFzt7sApS9PJPoXbgAzeNv">**http://localhost:8000/search?searchTerm=video_hash**</a></br>
+   **_POST Request:_** <a href="http://localhost:8000/search/QmYY1AkuDCV2C7EPN3vggRJqSFzt7sApS9PJPoXbgAzeNv">**http://localhost:8000/search/video_hash_here**</a></br>
 
    **Description:** Search records from the database by video hash. <br/>
 
    **Postman Screenshot:** <br/>
-   ![image](https://user-images.githubusercontent.com/100613640/198302708-d427f5a9-ff95-48db-8103-c7575a2190a3.png)
+   ![image](https://user-images.githubusercontent.com/100613640/198367332-61cfa98c-9949-4b0f-9ffc-ea28edc14074.png)
    <br/>
 
-   **Query Parameters:**
+   **Path Parameters:**
 
    ```sh
-   "searchTerm": "QmYY1AkuDCV2C7EPN3vggRJqSFzt7sApS9PJPoXbgAzeNv"
+   Template  -->  /:videoHash
+   Example   -->  /QmYY1AkuDCV2C7EPN3vggRJqSFzt7sApS9PJPoXbgAzeNv
    ```
 
 
