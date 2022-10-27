@@ -21,7 +21,7 @@
 
 ## Validate Token
 
-   **_GET Request:_** <a href="http://localhost:8000/evaluvate">**http://localhost:8000/evaluvate**</a></br>
+   **_GET Request:_** <a href="http://localhost:8000/evaluvate?address=addr1qxz5kymdh0j49emj5dzjpv7mdnacdzvmahefadsp3rkypkll54hl9gsny78lpvlvc2ktx6ww3zhysuja7p3fyzs0zjzq4dxest">**http://localhost:8000/evaluvate?address=wallet_address_here**</a></br>
 
    **Description:** Validate whether the token exists. <br/>
 
@@ -29,11 +29,9 @@
    ![image](https://user-images.githubusercontent.com/100613640/197275420-32b1d4b3-da19-4789-91c2-d7b39c1ec344.png)
    <br/>
 
-   **Request Body JSON:**
+   **Query Parameters:**
    ```sh
-   {
-    "address":"addr1qxz5kymdh0j49emj5dzjpv7mdnacdzvmahefadsp3rkypkll54hl9gsny78lpvlvc2ktx6ww3zhysuja7p3fyzs0zjzq4dxest"
-   }
+   "address":"addr1qxz5kymdh0j49emj5dzjpv7mdnacdzvmahefadsp3rkypkll54hl9gsny78lpvlvc2ktx6ww3zhysuja7p3fyzs0zjzq4dxest"
    ```
 
    **Response JSON:**
@@ -88,20 +86,18 @@
 
 ## Fetch Metadata
    
-   **_GET Request:_** <a href="http://localhost:8000/meta">**http://localhost:8000/meta**</a></br>
+   **_GET Request:_** <a href="http://localhost:8000/meta?hash=QmNu7czQQpmVjKtxGZFVBjN2rcmg9eC9HvpMfGU4Z2fVtR">**http://localhost:8000/meta?hash=metadata_hash_here**</a></br>
 
    **Description:** Fetch metadata by CID hash from IPFS. <br/>
 
    **Postman Screenshot:** <br/>
-   ![image](https://user-images.githubusercontent.com/100613640/197255622-e7812f28-4e0d-4801-bfd4-068e5c602aac.png)
+   ![image](https://user-images.githubusercontent.com/100613640/198300347-5321ab01-c503-4d98-ae08-f21118b40adc.png)
    <br/>
 
-   **Request Body JSON:**
+   **Query Parameters:**
 
    ```sh
-   {
-    "hash":"QmNu7czQQpmVjKtxGZFVBjN2rcmg9eC9HvpMfGU4Z2fVtR"
-   }
+   "hash":"QmNu7czQQpmVjKtxGZFVBjN2rcmg9eC9HvpMfGU4Z2fVtR"
    ```
 
    **Response JSON:**
@@ -142,20 +138,18 @@
 
 ## Fetch Uploaded File
 
-   **_GET Request:_** <a href="http://localhost:8000/file">**http://localhost:8000/file**</a></br>
+   **_GET Request:_** <a href="http://localhost:8000/file?hash=QmNu7czQQpmVjKtxGZFVBjN2rcmg9eC9HvpMfGU4Z2fVtR">**http://localhost:8000/file?hash=file_hash_here**</a></br>
 
    **Description:** Fetch media file by CID hash from IPFS. <br/>
 
    **Postman Screenshot:** <br/>
-   ![image](https://user-images.githubusercontent.com/100613640/197258553-3f2b0ddf-cdcf-4746-a77f-1ff3e1b9d3ab.png)
+   ![image](https://user-images.githubusercontent.com/100613640/198300613-8d693215-8b71-49da-9587-12a02beb4167.png)
    <br/>
 
-   **Request Body JSON:**
+   **Query Parameters:**
 
    ```sh
-   {
-    "hash":"QmNu7czQQpmVjKtxGZFVBjN2rcmg9eC9HvpMfGU4Z2fVtR"
-   }
+   "hash":"QmNu7czQQpmVjKtxGZFVBjN2rcmg9eC9HvpMfGU4Z2fVtR"
    ```
 
    **Response JSON:**
@@ -208,20 +202,18 @@
 
 ## Fetch From Database
 
-   **_GET Request:_** <a href="http://localhost:8000/database">**http://localhost:8000/database**</a></br>
+   **_GET Request:_** <a href="http://localhost:8000/database?id=4">**http://localhost:8000/database?id=record_id**</a></br>
 
    **Description:** Fetch details from database by id. <br/>
 
    **Postman Screenshot:** <br/>
-   ![image](https://user-images.githubusercontent.com/100613640/197260081-93243556-51c4-4820-b4b8-f71e09b4e758.png)
+   ![image](https://user-images.githubusercontent.com/100613640/198301025-46d536ba-c64d-4229-966b-55c0bd9bb5a0.png)
    <br/>
 
-   **Request Body JSON:**
+   **Query Parameters:**
 
    ```sh
-   {
-    "id":"1"
-   }
+   "id":"3"
    ```
 
    **Response JSON:**
@@ -285,43 +277,34 @@
 
 ## Search Term
 
-   **_POST Request:_** <a href="http://localhost:8000/search?searchTerm=video_hash">**http://localhost:8000/search?searchTerm=video_hash**</a></br>
+   **_POST Request:_** <a href="http://localhost:8000/search?searchTerm=QmYY1AkuDCV2C7EPN3vggRJqSFzt7sApS9PJPoXbgAzeNv">**http://localhost:8000/search?searchTerm=video_hash**</a></br>
 
    **Description:** Search records from the database by video hash. <br/>
 
    **Postman Screenshot:** <br/>
-   ![image](https://user-images.githubusercontent.com/100613640/197347655-ce8dea53-3907-46ee-b751-36061842566f.png)
+   ![image](https://user-images.githubusercontent.com/100613640/198302708-d427f5a9-ff95-48db-8103-c7575a2190a3.png)
    <br/>
 
-   **Query Parameters JSON:** <br/>
-   ![image](https://user-images.githubusercontent.com/100613640/197347742-6377ec60-3063-472e-bf82-57fcec3556b4.png)
-   <br/>
+   **Query Parameters:**
+
+   ```sh
+   "searchTerm": "QmYY1AkuDCV2C7EPN3vggRJqSFzt7sApS9PJPoXbgAzeNv"
+   ```
 
 
    **Response JSON:**
    ```sh
    [
     {
-        "id": 2,
-        "hashvideo": "video901283",
-        "hashmeta": "meta132123",
-        "wallet": "wallet123123",
-        "title": "title1",
-        "description": "description1",
-        "myDate": "2022-10-21T18:03:02.000Z",
-        "createdAt": "2022-10-21T18:03:02.000Z",
-        "updatedAt": "2022-10-21T18:03:02.000Z"
-    },
-    {
-        "id": 3,
-        "hashvideo": "video901283",
-        "hashmeta": "meta132123",
-        "wallet": "wallet123123",
-        "title": "title1",
-        "description": "description1",
-        "myDate": "2022-10-22T06:42:59.000Z",
-        "createdAt": "2022-10-22T06:42:59.000Z",
-        "updatedAt": "2022-10-22T06:42:59.000Z"
+        "id": 4,
+        "hashvideo": "QmYY1AkuDCV2C7EPN3vggRJqSFzt7sApS9PJPoXbgAzeNv",
+        "hashmeta": "QmSrBa39RMxDxgSh4rQvkw88UWVkbJDoAvuvGPp8FdHSUN",
+        "wallet": "addr1qxz5kymdh0j49emj5dzjpv7mdnacdzvmahefadsp3rkypkll54hl9gsny78lpvlvc2ktx6ww3zhysuja7p3fyzs0zjzq4dxest",
+        "title": "vid-0",
+        "description": "genesis video",
+        "myDate": "2022-10-23T09:10:46.000Z",
+        "createdAt": "2022-10-23T09:10:46.000Z",
+        "updatedAt": "2022-10-23T09:10:46.000Z"
     }
    ]
    ```
