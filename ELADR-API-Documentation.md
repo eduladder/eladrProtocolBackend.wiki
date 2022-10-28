@@ -281,19 +281,27 @@
 
 ## Search Term
 
-   **_POST Request:_** <a href="http://localhost:8000/search/QmYY1AkuDCV2C7EPN3vggRJqSFzt7sApS9PJPoXbgAzeNv">**http://localhost:8000/search/video_hash_here**</a></br>
+   **_POST Request:_** <a href="http://localhost:8000/search/QmYY1AkuDCV2C7EPN3vggRJqSFzt7sApS9PJPoXbgAzeNv">**http://localhost:8000/search/search_term_here**</a></br>
 
-   **Description:** Search records from the database by video hash. <br/>
+   **Description:** Search records from the database by video hash, title or description. <br/>
 
-   **Postman Screenshot:** <br/>
-   ![image](https://user-images.githubusercontent.com/100613640/198367332-61cfa98c-9949-4b0f-9ffc-ea28edc14074.png)
-   <br/>
+   **Postman Screenshots:** <br/>
+
+   *Search By Title or Description:* <br/>
+   ![image](https://user-images.githubusercontent.com/100613640/198699903-8f178241-942e-4765-b386-980929c8c84a.png)
+     <br/>
+
+   *Search By Video Hash:* <br/>
+   ![image](https://user-images.githubusercontent.com/100613640/198700305-12bfde95-8ba0-44ad-8a25-080c6f2a3651.png)
+     <br/>
 
    **Path Parameters:**
 
    ```sh
-   Template  -->  /:videoHash
+   Template  -->  /:searchTerm
    Example   -->  /QmYY1AkuDCV2C7EPN3vggRJqSFzt7sApS9PJPoXbgAzeNv
+                  /Genesis
+                  /GIF
    ```
 
 
