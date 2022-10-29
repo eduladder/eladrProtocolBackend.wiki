@@ -273,7 +273,8 @@
         "myDate": "2022-10-21T18:03:02.000Z",
         "createdAt": "2022-10-21T18:03:02.000Z",
         "updatedAt": "2022-10-21T18:03:02.000Z"
-    }, ...
+    }, 
+    ...
    ]
    ```
 
@@ -283,7 +284,7 @@
 
    **_POST Request:_** <a href="http://localhost:8000/search/QmYY1AkuDCV2C7EPN3vggRJqSFzt7sApS9PJPoXbgAzeNv">**http://localhost:8000/search/search_term_here**</a></br>
 
-   **Description:** Search records from the database by video hash, title or description. <br/>
+   **Description:** Search records from the database by video hash, title or description, and sort the responses by frequency of search term in them. <br/>
 
    **Postman Screenshots:** <br/>
 
@@ -309,15 +310,40 @@
    ```sh
    [
     {
-        "id": 4,
-        "hashvideo": "QmYY1AkuDCV2C7EPN3vggRJqSFzt7sApS9PJPoXbgAzeNv",
-        "hashmeta": "QmSrBa39RMxDxgSh4rQvkw88UWVkbJDoAvuvGPp8FdHSUN",
+        "id": 3,
+        "hashvideo": "vidHash",
+        "hashmeta": "QmSV7kCj",
         "wallet": "addr1qxz5kymdh0j49emj5dzjpv7mdnacdzvmahefadsp3rkypkll54hl9gsny78lpvlvc2ktx6ww3zhysuja7p3fyzs0zjzq4dxest",
-        "title": "vid-0",
-        "description": "genesis video",
-        "myDate": "2022-10-23T09:10:46.000Z",
-        "createdAt": "2022-10-23T09:10:46.000Z",
-        "updatedAt": "2022-10-23T09:10:46.000Z"
+        "title": "old old old",
+        "description": "very new new",
+        "myDate": "2022-10-29T06:03:33.000Z",
+        "createdAt": "2022-10-29T06:03:33.000Z",
+        "updatedAt": "2022-10-29T06:03:33.000Z",
+        "score": 5.657784907242558e-9
+    },
+    {
+        "id": 2,
+        "hashvideo": "vidHash",
+        "hashmeta": "QmSV7kCj",
+        "wallet": "addr1qxz5kymdh0j49emj5dzjpv7mdnacdzvmahefadsp3rkypkll54hl9gsny78lpvlvc2ktx6ww3zhysuja7p3fyzs0zjzq4dxest",
+        "title": "old old",
+        "description": "very new new",
+        "myDate": "2022-10-29T06:03:29.000Z",
+        "createdAt": "2022-10-29T06:03:29.000Z",
+        "updatedAt": "2022-10-29T06:03:29.000Z",
+        "score": 3.771856604828372e-9
+    },
+    {
+        "id": 1,
+        "hashvideo": "vidHash",
+        "hashmeta": "QmSV7kCj",
+        "wallet": "addr1qxz5kymdh0j49emj5dzjpv7mdnacdzvmahefadsp3rkypkll54hl9gsny78lpvlvc2ktx6ww3zhysuja7p3fyzs0zjzq4dxest",
+        "title": "old",
+        "description": "very new new",
+        "myDate": "2022-10-29T06:03:22.000Z",
+        "createdAt": "2022-10-29T06:03:22.000Z",
+        "updatedAt": "2022-10-29T06:03:22.000Z",
+        "score": 1.885928302414186e-9
     }
    ]
    ```
