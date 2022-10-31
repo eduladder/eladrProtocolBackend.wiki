@@ -5,7 +5,8 @@
    **Description:** Check if the server is up and running. <br/>
 
    **Postman Screenshot:** <br/>
-   ![image](https://user-images.githubusercontent.com/100613640/197250988-aa0ff5d3-b859-4e14-a42f-1829bb5b1da6.png)<br/>
+   ![image](https://user-images.githubusercontent.com/100613640/199097216-bc901272-623c-4697-86a0-095ab2f405a8.png)
+   <br/>
 
    **Response JSON:**
 
@@ -64,23 +65,24 @@
    **Description:** Post metadata to IPFS. <br/>
 
    **Postman Screenshot:** <br/>
-   ![image](https://user-images.githubusercontent.com/100613640/197253322-cf4c84f1-79e9-4195-806b-e59dc4d89321.png)
+   ![image](https://user-images.githubusercontent.com/100613640/199096010-942407dd-a73b-4501-9568-7487da2a8cfb.png)
    <br/>
 
    **Request Body JSON:**
 
    ```sh
    {
-    "name":"postmon",
-    "description":"s",
-    "wallet":"addr1qxz5kymdh0j49emj5dzjpv7mdnacdzvmahefadsp3rkypkll54hl9gsny78lpvlvc2ktx6ww3zhysuja7p3fyzs0zjzq4dxest"
+    "name":"moonman",
+    "description":"gif-0",
+    "wallet":"addr1qxz5kymdh0j49emj5dzjpv7mdnacdzvmahefadsp3rkypkll54hl9gsny78lpvlvc2ktx6ww3zhysuja7p3fyzs0zjzq4dxest",
+    "fileHash":"QmNu7czQQpmVjKtxGZFVBjN2rcmg9eC9HvpMfGU4Z2fVtR"
    }
    ```
 
    **Response JSON:**
 
    ```sh
-   https://gateway.ipfs.io/ipfs/QmNu7czQQpmVjKtxGZFVBjN2rcmg9eC9HvpMfGU4Z2fVtR
+   https://gateway.ipfs.io/ipfs/QmTwUQCSZQc7ptD9eQRowK38T8kTBxfLmvWonCBcnbWgsd
    ```
 
    <br/>
@@ -92,23 +94,24 @@
    **Description:** Fetch metadata by CID hash from IPFS. <br/>
 
    **Postman Screenshot:** <br/>
-   ![image](https://user-images.githubusercontent.com/100613640/198364304-3f4cd0b9-a04f-48c7-a4df-38d2a2ae59ca.png)
+   ![image](https://user-images.githubusercontent.com/100613640/199096400-d9154d74-a922-4eb9-81ca-9521e06dbc45.png)
    <br/>
 
    **Path Parameters:**
 
    ```sh
    Template  -->  /:hash
-   Example   -->  /QmNu7czQQpmVjKtxGZFVBjN2rcmg9eC9HvpMfGU4Z2fVtR
+   Example   -->  /QmTwUQCSZQc7ptD9eQRowK38T8kTBxfLmvWonCBcnbWgsd
    ```
 
    **Response JSON:**
 
    ```sh
    {
-    "name":"postmon",
-    "description":"s",
-    "wallet":"addr1qxz5kymdh0j49emj5dzjpv7mdnacdzvmahefadsp3rkypkll54hl9gsny78lpvlvc2ktx6ww3zhysuja7p3fyzs0zjzq4dxest"
+    "name":"moonman",
+    "description":"gif-0",
+    "wallet":"addr1qxz5kymdh0j49emj5dzjpv7mdnacdzvmahefadsp3rkypkll54hl9gsny78lpvlvc2ktx6ww3zhysuja7p3fyzs0zjzq4dxest",
+    "fileHash":"QmNu7czQQpmVjKtxGZFVBjN2rcmg9eC9HvpMfGU4Z2fVtR"
    }
    ```
 
